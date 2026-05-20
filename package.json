@@ -7,7 +7,7 @@
   "author": "John Finnson <john.finnson@shopify.com>",
   "repository": {
     "type": "git",
-    "url": "https://github.com/shopify-playground/pi-party"
+    "url": "https://github.com/jfinnson/pi-party"
   },
   "homepage": "https://piparty.quick.shopify.io",
   "keywords": ["pi", "pi-extension", "piparty", "quick", "socket.io", "multiplayer", "agent", "shopify"],

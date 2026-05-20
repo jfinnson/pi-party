@@ -16,7 +16,7 @@ You type in your TUI, they type in their browser. Pi sees both as user turns. Ev
 ## Install
 
 ```bash
-pi install github:shopify-playground/pi-party
+pi install github:jfinnson/pi-party
 ```
 
 Then in pi:
